@@ -1,0 +1,308 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "shadcn-github-toolkit",
+  "homepage": "https://github.com/hkantone/shadcn-ui",
+  "items": [
+    {
+      "name": "button",
+      "type": "registry:ui",
+      "title": "Button",
+      "description": "Accessible, variant-based button for React projects.",
+      "dependencies": ["class-variance-authority", "cn", "radix-ui"],
+      "categories": ["components"],
+      "files": [
+        {
+          "path": "apps/v4/registry/new-york-v4/ui/button.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "badge",
+      "type": "registry:ui",
+      "title": "Badge",
+      "description": "Compact status badge with variants and slot support.",
+      "dependencies": ["class-variance-authority", "cn", "radix-ui"],
+      "categories": ["components"],
+      "files": [
+        {
+          "path": "apps/v4/registry/new-york-v4/ui/badge.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "card",
+      "type": "registry:ui",
+      "title": "Card",
+      "description": "Composable card layout primitives.",
+      "dependencies": ["cn"],
+      "categories": ["components"],
+      "files": [
+        {
+          "path": "apps/v4/registry/new-york-v4/ui/card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "use-mobile",
+      "type": "registry:hook",
+      "title": "Mobile breakpoint hook",
+      "description": "React hook for a 768px mobile media query.",
+      "categories": ["helpers"],
+      "files": [
+        {
+          "path": "apps/v4/registry/new-york-v4/hooks/use-mobile.ts",
+          "type": "registry:hook"
+        }
+      ]
+    },
+    {
+      "name": "cn",
+      "type": "registry:lib",
+      "title": "Class name utility",
+      "description": "Re-export the cn utility for composing class names.",
+      "dependencies": ["cn"],
+      "categories": ["utilities"],
+      "files": [
+        {
+          "path": "apps/v4/registry/new-york-v4/lib/utils.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "design-tokens",
+      "type": "registry:item",
+      "title": "Design tokens",
+      "description": "Opt-in light and dark CSS design tokens; import the installed stylesheet explicitly.",
+      "categories": ["design-system"],
+      "files": [
+        {
+          "path": "registry-kits/design/tokens.css",
+          "type": "registry:file",
+          "target": "~/styles/registry-tokens.css"
+        }
+      ]
+    },
+    {
+      "name": "durable-ai-review",
+      "type": "registry:item",
+      "title": "Durable AI review workflow",
+      "description": "Tool-free AI review workflow using AI SDK and Workflow SDK. Requires framework integration and AI Gateway credentials.",
+      "dependencies": ["ai", "workflow"],
+      "categories": ["ai", "workflows"],
+      "files": [
+        {
+          "path": "registry-kits/ai/workflows/ai-review.ts",
+          "type": "registry:file",
+          "target": "~/workflows/ai-review.ts"
+        },
+        {
+          "path": "registry-kits/ai/workflows/start-ai-review.ts",
+          "type": "registry:file",
+          "target": "~/workflows/start-ai-review.ts"
+        },
+        {
+          "path": "registry-kits/ai/README.md",
+          "type": "registry:file",
+          "target": "~/docs/durable-ai-review.md"
+        }
+      ]
+    },
+    {
+      "name": "github-registry-skill",
+      "type": "registry:item",
+      "title": "GitHub registry agent skill",
+      "description": "Agent Skills-format instructions for discovering, inspecting, and installing GitHub registry items.",
+      "categories": ["ai", "agent-workflows"],
+      "files": [
+        {
+          "path": "skills/github-registry/SKILL.md",
+          "type": "registry:file",
+          "target": "~/.agents/skills/github-registry/SKILL.md"
+        }
+      ]
+    },
+    {
+      "name": "project-conventions",
+      "type": "registry:item",
+      "title": "Project conventions",
+      "description": "Starter agent instructions and editor settings; review before overwriting existing files.",
+      "categories": ["conventions"],
+      "files": [
+        {
+          "path": "registry-kits/conventions/AGENTS.md",
+          "type": "registry:file",
+          "target": "~/AGENTS.md"
+        },
+        {
+          "path": ".editorconfig",
+          "type": "registry:file",
+          "target": "~/.editorconfig"
+        }
+      ]
+    },
+    {
+      "name": "react-test-setup",
+      "type": "registry:item",
+      "title": "React test setup",
+      "description": "Separate Vitest and Testing Library configuration with a runnable example.",
+      "devDependencies": [
+        "vitest",
+        "jsdom",
+        "@testing-library/react",
+        "@testing-library/jest-dom"
+      ],
+      "categories": ["testing"],
+      "files": [
+        {
+          "path": "registry-kits/testing/vitest.registry.config.ts",
+          "type": "registry:file",
+          "target": "~/vitest.registry.config.ts"
+        },
+        {
+          "path": "registry-kits/testing/registry-setup.ts",
+          "type": "registry:file",
+          "target": "~/test/registry-setup.ts"
+        },
+        {
+          "path": "registry-kits/testing/example.test.tsx",
+          "type": "registry:file",
+          "target": "~/test/example.test.tsx"
+        },
+        {
+          "path": "registry-kits/testing/README.md",
+          "type": "registry:file",
+          "target": "~/docs/registry-testing.md"
+        }
+      ]
+    },
+    {
+      "name": "project-checks",
+      "type": "registry:item",
+      "title": "Project check automation",
+      "description": "Node script that verifies required package scripts exist.",
+      "categories": ["automation"],
+      "files": [
+        {
+          "path": "registry-kits/automation/check-project.mjs",
+          "type": "registry:file",
+          "target": "~/scripts/check-project.mjs"
+        }
+      ]
+    },
+    {
+      "name": "github-ci",
+      "type": "registry:item",
+      "title": "GitHub CI workflow",
+      "description": "Opt-in pnpm lint, typecheck, and test workflow plus its script preflight.",
+      "categories": ["ci"],
+      "files": [
+        {
+          "path": "registry-kits/automation/ci.yml",
+          "type": "registry:file",
+          "target": "~/.github/workflows/registry-kit-ci.yml"
+        },
+        {
+          "path": "registry-kits/automation/check-project.mjs",
+          "type": "registry:file",
+          "target": "~/scripts/check-project.mjs"
+        }
+      ]
+    },
+    {
+      "name": "github-release",
+      "type": "registry:item",
+      "title": "GitHub release workflow",
+      "description": "Manually publish a GitHub release for an existing tag; does not publish to npm.",
+      "categories": ["release"],
+      "files": [
+        {
+          "path": "registry-kits/automation/release.yml",
+          "type": "registry:file",
+          "target": "~/.github/workflows/registry-kit-release.yml"
+        }
+      ]
+    },
+    {
+      "name": "shadcn-mcp",
+      "type": "registry:item",
+      "title": "Shadcn MCP for VS Code",
+      "description": "VS Code MCP server configuration for browsing shadcn-compatible and GitHub registries.",
+      "categories": ["ai", "mcp"],
+      "files": [
+        {
+          "path": "registry-kits/mcp/mcp.json",
+          "type": "registry:file",
+          "target": "~/.vscode/mcp.json"
+        }
+      ]
+    },
+    {
+      "name": "migration-toolkit",
+      "type": "registry:item",
+      "title": "Migration toolkit",
+      "description": "Shadcn CLI migration guide and complete Radix-to-Base agent skill with reference tables.",
+      "categories": ["migrations", "ai"],
+      "files": [
+        {
+          "path": "registry-kits/migrations/README.md",
+          "type": "registry:file",
+          "target": "~/docs/registry-migrations.md"
+        },
+        {
+          "path": "skills/migrate-radix-to-base/SKILL.md",
+          "type": "registry:file",
+          "target": "~/.agents/skills/migrate-radix-to-base/SKILL.md"
+        },
+        {
+          "path": "skills/migrate-radix-to-base/class-mapping.md",
+          "type": "registry:file",
+          "target": "~/.agents/skills/migrate-radix-to-base/class-mapping.md"
+        },
+        {
+          "path": "skills/migrate-radix-to-base/consumer-props.md",
+          "type": "registry:file",
+          "target": "~/.agents/skills/migrate-radix-to-base/consumer-props.md"
+        },
+        {
+          "path": "skills/migrate-radix-to-base/disclosure.md",
+          "type": "registry:file",
+          "target": "~/.agents/skills/migrate-radix-to-base/disclosure.md"
+        },
+        {
+          "path": "skills/migrate-radix-to-base/display-misc.md",
+          "type": "registry:file",
+          "target": "~/.agents/skills/migrate-radix-to-base/display-misc.md"
+        },
+        {
+          "path": "skills/migrate-radix-to-base/form-controls.md",
+          "type": "registry:file",
+          "target": "~/.agents/skills/migrate-radix-to-base/form-controls.md"
+        },
+        {
+          "path": "skills/migrate-radix-to-base/menus.md",
+          "type": "registry:file",
+          "target": "~/.agents/skills/migrate-radix-to-base/menus.md"
+        },
+        {
+          "path": "skills/migrate-radix-to-base/overlays.md",
+          "type": "registry:file",
+          "target": "~/.agents/skills/migrate-radix-to-base/overlays.md"
+        },
+        {
+          "path": "skills/migrate-radix-to-base/universal-patterns.md",
+          "type": "registry:file",
+          "target": "~/.agents/skills/migrate-radix-to-base/universal-patterns.md"
+        },
+        {
+          "path": "skills/migrate-radix-to-base/wrapper-shapes.md",
+          "type": "registry:file",
+          "target": "~/.agents/skills/migrate-radix-to-base/wrapper-shapes.md"
+        }
+      ]
+    }
+  ]
+}

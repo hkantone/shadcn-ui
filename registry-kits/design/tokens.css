@@ -1,0 +1,13 @@
+/* Import this file from the application's stylesheet to opt in to these tokens. */
+:root {
+  --kit-background: oklch(0.99 0 0);
+  --kit-foreground: oklch(0.2 0.02 260);
+  --kit-accent: oklch(0.55 0.2 260);
+  --kit-radius: 0.625rem;
+}
+
+.dark {
+  --kit-background: oklch(0.18 0.02 260);
+  --kit-foreground: oklch(0.97 0 0);
+  --kit-accent: oklch(0.72 0.15 260);
+}

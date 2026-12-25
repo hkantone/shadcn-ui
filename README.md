@@ -8,6 +8,11 @@ A set of beautifully designed components that you can customize, extend, and bui
 
 Visit https://ui.shadcn.com/docs to view the documentation.
 
+## GitHub registry
+
+This repository also provides a source registry for reusable components,
+project kits, and AI workflows. See the [GitHub registry guide](./REGISTRY.md).
+
 ## Contributing
 
 Please read the [contributing guide](/CONTRIBUTING.md).
